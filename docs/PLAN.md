@@ -11,16 +11,16 @@
 
 ### Entregas
 
-- [ ] `npx create-next-app@latest` com TypeScript, Tailwind e App Router
-- [ ] Instalar e configurar shadcn/ui (`npx shadcn-ui@latest init`)
-- [ ] Instalar dependências: `@trpc/server`, `@trpc/client`, `@trpc/next`, `@tanstack/react-query`, `prisma`, `@prisma/client`, `zod`, `@supabase/supabase-js`, `@supabase/ssr`
-- [ ] Criar estrutura de pastas conforme `CLAUDE.md` (`app/`, `components/`, `lib/`, `server/`, `types/`)
-- [ ] Configurar `tailwind.config.ts` com tokens de cor do design system (`blue-800`, `slate-50`, `green-600`, `amber-600`)
-- [ ] Configurar fonte Inter em `layout.tsx`
-- [ ] Criar `.env.local` com variáveis: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `DATABASE_URL`
-- [ ] Configurar ESLint + Prettier
-- [ ] Criar `src/types/index.ts` com tipos base (`Lead`, `PipelineStage`, `User`, `Interaction`)
-- [ ] README básico com instruções de setup
+- [x] `npx create-next-app@latest` com TypeScript, Tailwind e App Router
+- [x] Instalar e configurar shadcn/ui (`npx shadcn-ui@latest init`) + componentes base (button, input, label, form, card, avatar, badge, separator, dropdown-menu)
+- [x] Instalar dependências: `@trpc/server`, `@trpc/client`, `@trpc/next`, `@tanstack/react-query`, `prisma`, `@prisma/client`, `zod`, `@supabase/supabase-js`, `@supabase/ssr`, `react-hook-form`, `@hookform/resolvers`
+- [x] Criar estrutura de pastas conforme `CLAUDE.md` (`app/`, `components/`, `lib/`, `server/`, `types/`)
+- [x] Configurar tokens de cor do design system via `@theme` em `globals.css` (Tailwind v4 — sem `tailwind.config.ts`)
+- [x] Configurar fonte Inter em `layout.tsx`
+- [x] Criar `.env.local` com variáveis: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `DATABASE_URL`, `DIRECT_URL` + `.env.local.example` documentado
+- [x] Configurar ESLint + Prettier
+- [x] Criar `src/types/index.ts` com tipos base (`Lead`, `PipelineStage`, `User`, `Interaction`)
+- [x] README básico com instruções de setup
 
 **Commit final:** `chore: scaffold inicial do projeto CRM Araújo`
 
